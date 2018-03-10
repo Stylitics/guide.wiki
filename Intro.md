@@ -1,5 +1,3 @@
-# Intro
-
 Stylitics turns your product catalog into visually appealing, shoppable outfits. We offer drop in widgets and an API so you can feature these outfits on product detail pages, dedicated themed gallery pages, emails, and more.
 
 ## Getting started - Identifying products
