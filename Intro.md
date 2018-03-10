@@ -59,6 +59,6 @@ Product Imagery questionnaire
 
 # Next Steps
 
-Once we have a plan for identifying and ingesting your products
+Once we have a plan for identifying and ingesting your products, we can begin implementation via our drop-in widgets ([widget setup guide](widget-setup-guide)) or via our API (see API guide)
 
 
