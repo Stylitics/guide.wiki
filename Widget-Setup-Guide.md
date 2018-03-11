@@ -1,9 +1,9 @@
 ## Basic example
 ```
-http://widget.stylitics.com/preview.html?data-username=vince-camuto&data-rows=1&data-cols=3&data-total=3&data-target=widget-target
+http://widget.stylitics.com/preview.html?data-username=vince-camuto&data-item-number=9099391&data-cols=3&data-total=3&data-target=widget-target
 ```
 
-[See live](http://widget.stylitics.com/preview.html?data-username=vince-camuto&data-rows=1&data-cols=3&data-total=3&data-target=widget-target)
+[See live](http://widget.stylitics.com/preview.html?data-username=vince-camuto&data-item-number=9099391&data-cols=3&data-total=3&data-target=widget-target)
 
 ## React.js compatability
 
