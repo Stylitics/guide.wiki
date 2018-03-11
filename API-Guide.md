@@ -1,8 +1,8 @@
-#Intro
+# Intro
 
 The Stylitics API supports http or https requests, and is CORS enabled.  Outfit results are cached, and the cache is refreshed hourly.  When editing outfits on the Stylitics outfitting platform, be aware that the changes will take up to an hour to be reflected in the API results.  Only published outfits will appear in API results.
 
-#Endpoints
+# Endpoints
 
 ## GET /api/outfits
 
