@@ -2,14 +2,16 @@
 
 ### Basic PDP example
 ```
-http://widget.stylitics.com/preview.html?data-username=vince-camuto&data-item-number=9099391&data-cols=3&data-total=3&data-target=widget-target
+<script class="closetspace-widget-script"
+        src="http://widget.stylitics.com/widget.js?data-username=vince-camuto&data-item-number=9099391&data-cols=3&data-total=3&data-target=widget-target"></script>
 ```
 
 [See live](http://widget.stylitics.com/preview.html?data-username=vince-camuto&data-item-number=9099391&data-cols=3&data-total=3&data-target=widget-target)
 
 ### Basic Gallery (tag-based) example
 ```
-http://widget.stylitics.com/preview.html?data-username=vince-camuto&data-tags=test&data-cols=3&data-total=3&data-target=widget-target
+<script class="closetspace-widget-script"
+        src="http://widget.stylitics.com/widget.js?data-username=vince-camuto&data-tags=test&data-cols=3&data-total=3&data-target=widget-target"></script>
 ```
 
 [See live](http://widget.stylitics.com/preview.html?data-username=vince-camuto&data-tags=test&data-cols=3&data-total=3&data-target=widget-target)
