@@ -18,7 +18,7 @@ The Stylitics API supports http or https requests, and is CORS enabled.  Outfit 
 
 **item_number**
 
-- Only return outfits containing the item identified in Stylitics by the parameter value.  In the Stylitics outfitting platform, this field is called `remote_id`.  It typically represent a colorway-level identifier for your product.
+- Only return outfits containing the item identified in Stylitics by the parameter value.  In the Stylitics outfitting platform, this field is called `remote_id`.  It typically represent a colorway-level identifier for your product.  **Supports multiple values by passing a comma-separated list of identifiers**
 
 **tags**
 
@@ -26,7 +26,7 @@ The Stylitics API supports http or https requests, and is CORS enabled.  Outfit 
 
 **all_tags**
 
-- A comma separated list of tags.  The outfit results will contain outfits matching **all** of the provided tags.
+- A comma separated list of tags.  The outfit results will contain outfits matching **all** of the provided tags.  If both `tags` and `all_tags` are provided, the logic of `tags` is applied first, then `all_tags`.  If the two sets of tags are disjoint, no results will be returned.
 
 **callback**
 
@@ -34,7 +34,7 @@ The Stylitics API supports http or https requests, and is CORS enabled.  Outfit 
 
 **gender**
 
-- Outfits returned will only be those containing items matching the specified gender. Eligible values are `male` and `female`, case sensitive.
+- Outfits returned will only be those containing items matching the specified gender. Eligible values are `male` and `female`, case sensitive. Not required for almost all use cases (one scenario would be if you have tags that are used for both mens' and womens' outfits, but generally your account & tagging plan will be set up to avoid this)
 
 **region**
 
