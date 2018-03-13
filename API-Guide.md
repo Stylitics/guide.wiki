@@ -42,6 +42,20 @@ The Stylitics API supports http or https requests, and is CORS enabled.  Outfit 
 
 **Other params listed in the API Explorer are either used only by Stylitics' drop-in widget, or are deprecated.**
 
+### Response data
+
+ - Outfits
+   - id - integer - the Stylitics outfit ID
+   - tags - array of strings - any tags associated with this outfit
+   - account_username - string - the Stylitics outfitting platform account the outfit belongs to (for example, if your client username is `yourcompany` and you use multiple accounts, this might be something like `yourcompany-women`
+   - session_id - string - If using Stylitics' tracking, please set this value into a cookie named `styliticsWidgetSession` with an expiration of 96 hours (or whatever has been agreed to)
+   - impression_id - string - can be ignored
+   - image_url - string - default collage image url for the outfit.  It is the same as `lookbook_image_url`, 450x450
+   - large_image_url - string - large collage image url.  Prefer this for mobile.
+   - lookbook_image_url - string - 450x450 version of the collage image
+   - items - array of items - see Items section below
+
+
 ## GET /api/outfits/:id
 
 Get a single outfit by its Stylitics ID
