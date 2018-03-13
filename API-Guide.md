@@ -54,7 +54,22 @@ The Stylitics API supports http or https requests, and is CORS enabled.  Outfit 
    - large_image_url - string - large collage image url.  Prefer this for mobile.
    - lookbook_image_url - string - 450x450 version of the collage image
    - items - array of items - see Items section below
-
+- Items
+  - item_id - integer - Stylitics internal ID for this item
+  - remote_id - string - the clients' identifier for this product (typically colorway-level).  Equivalent to the `item_number` value that would be passed as a __request__ param for this item.
+  - name - string - name of the item
+  - price - decimal - price of the item, if available
+  -  sale_price - sale price, if available and logic around this has been set up with Stylitics (not default)
+  - retailer - string - retailer of the item
+  - affiliate_link - purchase link for the item (the name of this field is a legacy artifact; is not typically actually an affiliate link.  It is whatever the client provided to Stylitics as the purchase url for the item)
+  - brand - string - brand of the item
+  - style - string - Stylitics' most-specific categorization of the item
+  - retailer_style - string - if provided in a feed, the retailer's most-specific categorization of the item
+  - region - string - region the item belongs to.  Null unless you've discussed/setup regional distinctions with Stylitics
+  - image_url - string - default image url for the item (same as `small_image_url` below).
+  - small_image_url - string - small image url for the item
+  - large_image_url - string - larger image url for the item - prefer this for mobile or outfit detail page implementations
+  - account_username - string - same as this field in Outfit, above
 
 ## GET /api/outfits/:id
 
