@@ -24,7 +24,7 @@ Ideally, you will provide Stylitics with some form of structured data representi
 
 At minimum, this should provide the aforementioned ID (ideally colorway level) and the canonical url for that product.  This enables Stylitics to - at additional cost, excepting the pilot phase - manually or programmatically scrape other required details such as product name, primary image, category, etc.
 
-Please see our detailed guide for fields that would be ideal for Stylitics to receive in the product feed. See also our discussion of out-of-stock checking.
+Please see our [detailed guide for fields](https://github.com/Stylitics/guide/wiki/product-feed-data-needs-guide) that would be ideal for Stylitics to receive in the product feed. See also our discussion of out-of-stock checking.
 
 Initial client feed questionairre
 
