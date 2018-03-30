@@ -10,7 +10,7 @@ The Stylitics API supports http or https requests, and is CORS enabled.  Outfit 
 
 **username**
 
-- The username give to you by Stylitics. This will scope the request to any accounts you have with Stylitics (for example, if you have more than one, like `yourcompany-men` and `yourcompany-women` you will just pass `yourcompany`
+- The username given to you by Stylitics. This will scope the request to any accounts you have with Stylitics (for example, if you have more than one, like `yourcompany-men` and `yourcompany-women` you will just pass `yourcompany`
 
 **total**
 
