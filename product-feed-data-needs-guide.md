@@ -1,0 +1,64 @@
+All of these are are fields for a single product (or product+colorway).  They all start with "Retailer" just to indicate these are coming from a client's data & are not internally generated Stylitics product attributes.
+
+Additional ones may be hard- or soft-required depending on custom business logic for outfit creation and/or API response filtering.
+
+- Retailer Product Page URL
+  - URL of the page where user can buy / order the product
+- Retailer Parent SKU / Retailer Item Number
+  - An ID that we will use to identify the product variation to show outfits for.  Typically this is at the color level, but can also be at the product level.  (In contrast, it's not the SKU, which would typically incorporate size as well as which product & colorway)
+- Retailer Product Name
+  - user-facing display name of the product
+- Retailer Brand Name
+  - relevant if you sell multiple brands, can be omitted if all of your products are the same brand
+- Retailer Name
+  - relevant if you offer products from multiple retailers, can be omitted if all of your products are from the same retailer
+- Retailer Availability
+  - this can be an inventory count, inventory health metric, or other data - you just need to tell us what values indicate that a product is / is not available.
+- Retailer Price
+- Regular price
+- Retailer Image URL
+  - URL of the primary image of the product (or, ideally, image of front-facing off-model shot)
+- Retailer Sale Price
+- Retailer Gender
+- Retailer Region
+  - relevant if splitting products between regional accounts (ie, U.S. and Canada)
+- Retailer Size
+  - sizes for the given product / colorway (optional, not used in standard offerings)
+- Retailer Item Style
+  - mid- or low-level categorization for the product (ie, Tops > *Sweater*)
+- Retailer Category
+  - mid- or high-level categorization for the product (ie, *Tops* > Sweater)
+- Retailer Color
+  - color name
+- Retailer Color Hex Value
+  - hex color code for the product's main color, if available
+- Retailer Material
+  - product fabric
+- Retailer Brand Group
+  - relevant if you have sub-brands / labels
+- Retailer Age Group
+  - ie "children", "toddlers", etc
+- Retailer Department
+- Retailer Color Family
+  - if you have a hierarchy of colors, this would be the highest level (ie Blue > Light Blue > Aqua Swatch 2)
+- Retailer Color Code
+  - if you use an immutable color code (not e.g. hex or rgb) for potentially changing color names (for example, "MBLK" for a color that used to be Midnight and is now Midnight Black)
+- Retailer Secondary Color
+- Retailer Secondary Color Family
+- Retailer Secondary Color Hex Value
+- Retailer Secondary Color Code
+- Retailer On Sale
+  - Indicator that the product is or is not *currently* on sale (markdown)
+- Retailer Clearance Flag
+  - Indicator of if the product is on clearance (if different than on sale)
+- Retailer Pattern
+- Retailer Occasion
+  - If you designate occasions for which the product might fit.  Rare, "Collection" below might be a better fit.
+- Retailer Theme
+  - promotion or calendar based grouping
+- Retailer Collection
+  - cross-category grouping that doesn't fall into "Theme"
+- Retailer Inventory Count
+  - Can be used in lieu of or in addition to Availability
+- Retailer Cost
+  - If interested in margin based rules for outfit display or margin based rules in reports
