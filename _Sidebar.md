@@ -6,6 +6,8 @@
 
 [Widget Setup Guide](https://github.com/Stylitics/guide/wiki/widget-setup-guide)
 
+[Widget CSS customization guide](https://github.com/Stylitics/guide/wiki/Widget-CSS-(standard-widget))
+
 [Tracking (pixel) guide](https://github.com/Stylitics/guide/wiki/tracking-guide)
 
 [Data policy & legal FAQ](https://github.com/Stylitics/guide/wiki/Legal-and-policy-answers)
