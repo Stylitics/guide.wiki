@@ -1,15 +1,15 @@
 Here are the classes you'll probably want to override with your brand's font styles, at the least:
 
 .cs-widget-title
+
 .cs-widget-item-name
+
 .cs-widget-item-shop-link
 
 
 Below are the full CSS styles that the widget writes to the page for reference in your desired customizations:
 
-```
-<style type="text/css">
-
+```css
 .cs-widget-price{
   position: absolute;
   top: 6%;
@@ -162,6 +162,5 @@ Below are the full CSS styles that the widget writes to the page for reference i
   text-align: center;
   border-bottom: 1px #EEE solid;
 }
-</style>
 ```
 
