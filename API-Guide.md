@@ -4,6 +4,10 @@ The Stylitics API supports http or https requests, and is CORS enabled.  Outfit 
 
 # Endpoints
 
+## URL root
+
+widget-api.stylitics.com
+
 ## GET /api/outfits
 
 ### Params
