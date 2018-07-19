@@ -95,6 +95,9 @@ One use of this is if you are running an A/B test, but cannot (or do not wish to
 **data-hover**
 - If true, the items will be revealed when the user hovers over the outfit, rather than showing the "View Items" button and revealing on click.
 
+**data-show-item-prices**
+- If true, will show item price next before the CTA (default "Shop") in the item detail view, for each item with a price.
+
 **data-show-price**
 - If true, and if all items in the outfit have a valid price field value, show a circular badge in the upper right of the outfit with the total outfit price.
 
