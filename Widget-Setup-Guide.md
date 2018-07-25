@@ -26,7 +26,7 @@ You **must** give the widget script tag a `class` of `closetspace-widget-script`
 
 ## Security 
 
-The widget will load on either 'HTTP' or a secure 'HTTPS' with an edit of the source url ‘http://' or ‘https://' in the widget script. 
+The widget will load on either `HTTP` or a secure `HTTPS` with an edit of the source url `http://` or `https://` in the widget script. 
 
 ## Mobile widget behavior
 
