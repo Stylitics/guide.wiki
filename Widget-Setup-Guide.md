@@ -24,6 +24,10 @@ The div where the widget will rendered should _not_ be re-rendered on a state ch
 
 You **must** give the widget script tag a `class` of `closetspace-widget-script` to work around some older (but still "modern") version of IE that do not have certain functions for finding the currently executing script (which the widget needs to do to pull the params out of its own `src` url params).
 
+## Security 
+
+The widget will load on either 'HTTP' or a secure 'HTTPS' with an edit of the source url ‘http://' or ‘https://' in the widget script. 
+
 ## Mobile widget behavior
 
 The widget is "responsive" at the time of rendering, but not dynamically (i.e., resizing a browser window to be much smaller).  If the user's screen is less than 1024px wide, the widget will report any related engagement events as "mobile", but will not alter the rendering of the widget unless it is less than 768px wide.  Under that, the widget will:
