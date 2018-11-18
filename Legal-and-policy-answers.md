@@ -13,7 +13,7 @@ Access control:
     - Method: Email / Password access to AWS console
     - Grantees: Rohan Deuskar (CEO, Stylitics) & Jeremy Raines (VP of Technology, Stylitics)
 - FTP server hosted by HostedFTP.com (Optional, per client requirements)
-  - Only if FTP or SFTP is chosen by Macy's as the delivery method to Stylitics for product data
+  - Only if FTP or SFTP is chosen by the client as the delivery method to Stylitics for product data
   - Data feed files
     - Deleted after ingestion by Stylitics
     - Method:  Username and password authentication
