@@ -79,6 +79,12 @@ widget-api.stylitics.com
 
 Get a single outfit by its Stylitics ID
 
-## Redirects
+## GET /api/items/replacements
 
-See our Email Guide for using this part of the API
+Get a set of suggested replacement items for a given item or comma separated list of items
+
+### Request
+- **ids** - a single Stylitics item ID or comma separated list of item IDs
+
+The response will be keyed by the item ids provided to indicate which items are intended as replacements for which specified ids
+
