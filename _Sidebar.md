@@ -8,5 +8,5 @@
 
 [v3 Widget Setup Guide](https://web-assets.stylitics.com/demo-site/latest/Classic.html)
 
-[Tracking (pixel) guide](https://github.com/Stylitics/guide/wiki/tracking-guide)
+[Tracking (pixel) guide](https://web-assets.stylitics.com/purchase-tracking/latest/module-styliticsTrackPurchase.html)
 
