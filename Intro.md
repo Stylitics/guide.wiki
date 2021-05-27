@@ -26,7 +26,7 @@ At minimum, this should provide the aforementioned ID (ideally colorway level) a
 
 Please see our [detailed guide for fields](https://github.com/Stylitics/guide/wiki/product-feed-data-needs-guide) that would be ideal for Stylitics to receive in the product feed. See also our discussion of out-of-stock checking.
 
-Initial client feed questionairre
+Initial client feed questionnaire
 
 - [ ] What field will we use for product identifier?
 - [ ] Can you provide a product feed?
