@@ -8,7 +8,5 @@
 
 [v2 Widget Setup Guide](https://widget.stylitics.com/v2)
 
-[Widget CSS customization guide](https://github.com/Stylitics/guide/wiki/Widget-CSS-(standard-widget))
-
 [Tracking (pixel) guide](https://github.com/Stylitics/guide/wiki/tracking-guide)
 
