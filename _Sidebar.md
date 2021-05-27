@@ -6,5 +6,7 @@
 
 [v2 Widget Setup Guide](https://widget.stylitics.com/v2)
 
+[v3 Widget Setup Guide](https://web-assets.stylitics.com/demo-site/latest/Classic.html)
+
 [Tracking (pixel) guide](https://github.com/Stylitics/guide/wiki/tracking-guide)
 
