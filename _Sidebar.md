@@ -4,8 +4,6 @@
 
 [API guide](https://github.com/Stylitics/guide/wiki/api-guide)
 
-[v1 Widget Setup Guide (deprecated)](https://github.com/Stylitics/guide/wiki/widget-setup-guide)
-
 [v2 Widget Setup Guide](https://widget.stylitics.com/v2)
 
 [Tracking (pixel) guide](https://github.com/Stylitics/guide/wiki/tracking-guide)
